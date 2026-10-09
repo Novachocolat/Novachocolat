@@ -19,8 +19,7 @@
 
 - 🎓 Étudiant en **3ème année de BUT Informatique** à l'IUT du Littoral Côte d'Opale (Calais)
 - 💼 **Vice-Président** de [JrCanDev](https://github.com/JrCanDev), notre association étudiante
-- 🚀 Fondateur de **[Miyabi Corp](https://miyabicorp.fr)**
-- 🌱 En ce moment, j'apprends : Docker (Consolidation des connaissances), Astro, Firebase
+- 🌱 En ce moment, j'apprends : Docker & Firebase (Consolidation des connaissances); Astro
 - 🔎 Je recherche : Stage de 14 à 16 semaines à partir de mi-mars
 
 ---
@@ -77,7 +76,7 @@
 ## 📫 Me retrouver
 
 <p align="center">
-  <a href="https://miyabicorp.fr"><img src="https://img.shields.io/badge/Miyabi_Corp-Site-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site" /></a>
+  <a href="https://novachocolat.github.io/novalys_portfolio"><img src="https://img.shields.io/badge/Portfolio-site-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site" /></a>
   <a href="https://www.linkedin.com/in/lysandre-pace-boulnois-922015330/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://instagram.com/lysandrepb"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 

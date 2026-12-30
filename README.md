@@ -55,7 +55,7 @@
 
 | Projet | Description | Technos |
 |--------|-------------|---------|
-| [**tcg-spa-novachocolat**](https://github.com/Novachocolat/tcg-spa-novachocolat) | SPA de jeu de cartes façon Pokémon : authentification, gestion de decks, matchmaking et matchs en temps réel avec Socket.io | ![Vue](https://img.shields.io/badge/Vue_3-42b883?logo=vuedotjs&logoColor=white) ![TS](https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white) |
+| [**coursesrec**](https://github.com/Novachocolat/coursesrec) | Enregistrement d'un cours ou d'une réunion, transcription locale avec Whisper et notes structurées par IA | ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white) ![TS](https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white) |
 | [**S2_02_ihm**](https://github.com/Novachocolat/S2_02_ihm) | Market Tracer : application de bureau de gestion de stock de supermarché avec optimisation de parcours de courses (algorithme A*) | ![Python](https://img.shields.io/badge/Python-3776ab?logo=python&logoColor=white) ![PyQt6](https://img.shields.io/badge/PyQt6-41cd52?logo=qt&logoColor=white) |
 | [**our-last-hope**](https://github.com/Novachocolat/our-last-hope) | Jeu textuel en C dans un monde post-apocalyptique : exploration, inventaire, système de sauvegarde | ![C](https://img.shields.io/badge/C-a8b9cc?logo=c&logoColor=black) |
 | [**site_iut**](https://github.com/Novachocolat/site_iut) | Portail étudiant pour l'IUT : emplois du temps, outils ULCO, règlements, recherche, thème clair/sombre | ![HTML](https://img.shields.io/badge/HTML-e34f26?logo=html5&logoColor=white) |
